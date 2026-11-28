@@ -265,3 +265,15 @@ test('diagrams preserve source for the actual Mermaid and infographic enhancers'
   assert.match(html, /infographic list-row-simple-horizontal/);
   assert.doesNotMatch(html, /data-processed=/);
 });
+
+test('Obsidian colored mark syntax renders identically in the editor preview and respects enableShokaEffects', async () => {
+  const { html } = await renderEditorMarkdown('==🔴重点== 与 ==🔵**加粗**==');
+  assert.match(html, /<span class="red">重点<\/span>/);
+  assert.match(html, /<span class="blue"><strong>加粗<\/strong><\/span>/);
+
+  const disabled = await renderEditorMarkdown('==🔴重点==', {
+    contentConfig: { enableShokaEffects: false },
+  });
+  assert.match(disabled.html, /==🔴重点==/);
+  assert.doesNotMatch(disabled.html, /class="red"/);
+});

@@ -187,7 +187,10 @@ export const syntaxEntries: SyntaxEntry[] = [
     category: 'Shoka 文字',
     description: '为文字添加主题颜色或彩虹效果。',
     source: '[粉色文字]{.pink} [蓝色文字]{.blue} [彩虹文字]{.rainbow}',
-    notes: ['颜色支持 red、pink、orange、yellow、green、aqua、blue、purple、grey。仅添加类名不会创建新的自定义颜色。'],
+    notes: [
+      '颜色支持 red、pink、orange、yellow、green、aqua、blue、purple、grey。仅添加类名不会创建新的自定义颜色。',
+      '也兼容 Obsidian 彩色高亮写法：==🔴文字==（支持 🔴🩷🟠🟡🟢🩵🔵🟣⚪⚫🩶🌈）。',
+    ],
   },
   {
     id: 'keyboard',

@@ -181,6 +181,11 @@ spoiler-span:not(:defined)[data-fallback-revealed="true"],
   color: var(--color-grey);
 }
 
+/* Keep nested bold text inheriting the surrounding Shoka color */
+:is(.red, .pink, .orange, .yellow, .green, .aqua, .blue, .purple, .grey) strong {
+  color: inherit;
+}
+
 /* --- Rainbow text --- */
 .rainbow {
   background: linear-gradient(
