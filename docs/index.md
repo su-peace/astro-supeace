@@ -18,8 +18,11 @@
   - 碎碎念动态归档：[`docs/features/moments.md`](./features/moments.md)（另含 [英文版](./features/moments.en.md) / [日文版](./features/moments.ja.md)）
   - 友链分组配置：[`docs/features/friend-link-groups.md`](./features/friend-link-groups.md)
   - 链接嵌入功能：[`docs/features/link-embedding.md`](./features/link-embedding.md)（注意局部偏差：Tweet 为前端 `EmbedHydrator` Portal 懒水合）
+  - Agent 笔记完善与写作规范：[`docs/features/note-refinement-guide.md`](./features/note-refinement-guide.md)
+- **待优化项巡检（只记录，暂未修改源码）**：
+  - 总览与优先级看板：[`docs/improvements/README.md`](./improvements/README.md)（分专题存放配置与内容、静态资产与性能、工程与 CI、仓库卫生与文档 4 份独立清单）
 
-## 2. 现行与有效文档（12 项）
+## 2. 现行与有效文档（18 项）
 
 | 路径 | 主题定位 | 源码一致性状态 | 阅读时机 |
 | --- | --- | --- | --- |
@@ -33,6 +36,12 @@
 | [`docs/features/moments.md`](./features/moments.md) | 碎碎念（Moments）中文配置、内容语义、缓存边界与验收步骤 | `现行权威` | 启用或修改 Moments 前 |
 | [`docs/features/moments.en.md`](./features/moments.en.md) | Moments 英文配置、内容语义与验收步骤 | `现行权威` | 核对 Moments 英文文档时 |
 | [`docs/features/moments.ja.md`](./features/moments.ja.md) | Moments 日文配置、内容语义与验收步骤 | `现行权威` | 核对 Moments 日文文档时 |
+| [`docs/features/note-refinement-guide.md`](./features/note-refinement-guide.md) | 面向 AI Agent 的笔记完善与写作规范（分类、Frontmatter、落款、Shoka/Obsidian 语法与校验清单） | `现行权威` | Agent 完善或撰写博文前 |
+| [`docs/improvements/README.md`](./improvements/README.md) | 仓库待优化项总览与 P0/P1/P2 优先级看板 | `现行权威` | 规划后续优化任务前 |
+| [`docs/improvements/01-config-and-content.md`](./improvements/01-config-and-content.md) | 待优化项：站点配置占位符、测试文章、多语言示例与索引缓存 | `现行权威` | 整理配置与内容资产前 |
+| [`docs/improvements/02-assets-and-performance.md`](./improvements/02-assets-and-performance.md) | 待优化项：超大封面图/动图压缩、PWA 图标与首页 JSON-LD | `现行权威` | 优化性能与 SEO 前 |
+| [`docs/improvements/03-engineering-and-ci.md`](./improvements/03-engineering-and-ci.md) | 待优化项：GitHub Actions CI、脚本拼写与核心模块单测缺口 | `现行权威` | 建设工程门禁与测试前 |
+| [`docs/improvements/04-repo-hygiene-and-docs.md`](./improvements/04-repo-hygiene-and-docs.md) | 待优化项：过时 Skill、上游遗留文件、断链与局部文档偏差 | `现行权威` | 清理仓库卫生与同步文档前 |
 | [`docs/overview/08-animation-system.md`](./overview/08-animation-system.md) | 减弱动画规范与 Motion 12.43.0 体系（前 38 行准确，后半段含旧示例） | `基本有效（局部偏差）` | 改动动效或减弱动画逻辑前 |
 | [`docs/overview/11-deployment-adapters.md`](./overview/11-deployment-adapters.md) | Static nginx 与 Dynamic Astro Node 部署路径、缓存与故障隔离边界 | `现行权威` | 使用或改造动态容器部署时 |
 

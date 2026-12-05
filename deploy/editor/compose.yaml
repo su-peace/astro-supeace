@@ -2,7 +2,7 @@ name: koharu-editor
 
 services:
   blog:
-    image: astro-koharu-editor-static:local
+    image: astro-supeace-editor-static:local
     build:
       context: ../..
       dockerfile: docker/Dockerfile

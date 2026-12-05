@@ -25,6 +25,7 @@ export const RESERVED_ROUTES = new Set([
   'sitemap-index.xml',
   'robots.txt',
   'favicon.ico',
+  'favicon.svg',
   // Astro internals (prevent potential conflicts)
   '_astro',
   '_actions',

@@ -299,7 +299,7 @@ function extractValidatedBackupSnapshot(backupPath: string, tempDir: string, bac
 export function getRestorePreview(backupPath: string, options: RestoreOptions = {}): RestorePreview {
   const workspace = options.workspace ?? DEFAULT_WORKSPACE;
   const projectRoot = workspace.root;
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'astro-koharu-restore-preview-'));
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'astro-supeace-restore-preview-'));
 
   try {
     const validated = extractValidatedBackupSnapshot(backupPath, tempDir, workspace.backupDir);
@@ -333,7 +333,7 @@ export function getRestorePreview(backupPath: string, options: RestoreOptions = 
 export function restoreBackup(backupPath: string, options: RestoreOptions = {}): RestoreOutput {
   const workspace = options.workspace ?? DEFAULT_WORKSPACE;
   const projectRoot = workspace.root;
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'astro-koharu-restore-'));
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'astro-supeace-restore-'));
   let transactionDir: string | null = null;
   let preserveTransaction = false;
 

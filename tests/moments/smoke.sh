@@ -3,8 +3,8 @@ set -euo pipefail
 
 fixture_port="${MOMENTS_FIXTURE_PORT:-4178}"
 blog_port="${MOMENTS_BLOG_PORT:-4329}"
-fixture_log="${TMPDIR:-/tmp}/astro-koharu-moments-fixture.log"
-blog_log="${TMPDIR:-/tmp}/astro-koharu-moments-blog.log"
+fixture_log="${TMPDIR:-/tmp}/astro-supeace-moments-fixture.log"
+blog_log="${TMPDIR:-/tmp}/astro-supeace-moments-blog.log"
 fixture_pid=''
 blog_pid=''
 

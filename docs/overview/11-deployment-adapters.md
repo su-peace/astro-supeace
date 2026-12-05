@@ -1,6 +1,6 @@
 # Deployment Adapters
 
-astro-koharu 提供两条明确分离的部署路径：默认的 **static nginx** 与启用碎碎念时使用的
+astro-supeace 提供两条明确分离的部署路径：默认的 **static nginx** 与启用碎碎念时使用的
 **dynamic Astro Node standalone**。默认仍是纯静态站；安装或升级代码不会自动开启动态能力。
 
 ## 模式对照

@@ -20,7 +20,7 @@ const args = parseArgs();
 // 显示帮助
 if (args.help) {
   console.log(`
-koharu - astro-koharu CLI
+koharu - astro-supeace CLI
 
 用法:
   pnpm koharu              交互式主菜单
@@ -140,7 +140,7 @@ function KoharuApp() {
         <Text bold color="magenta">
           koharu
         </Text>
-        <Text dimColor> - astro-koharu CLI</Text>
+        <Text dimColor> - astro-supeace CLI</Text>
       </Box>
 
       {mode === 'menu' && (

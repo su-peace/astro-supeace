@@ -1,7 +1,11 @@
 {
-  "name": "astro-koharu",
+  "name": "astro-supeace",
   "type": "module",
   "version": "7.7.4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/su-peace/astro-supeace.git"
+  },
   "packageManager": "pnpm@10.28.2",
   "engines": {
     "node": ">=22.20.0"
@@ -56,7 +60,7 @@
     "test:moments:smoke": "bash tests/moments/smoke.sh",
     "test:moments:docker": "sh docker/smoke-dynamic.sh",
     "cms": "cd cms && pnpm dev",
-    "cms:install": "pnpm --filter astro-koharu-cms install",
+    "cms:install": "pnpm --filter astro-supeace-cms install",
     "docker:up": "docker compose --env-file ./.env -f docker/docker-compose.yml up -d --build",
     "docker:down": "docker compose -f docker/docker-compose.yml down",
     "docker:logs": "docker compose -f docker/docker-compose.yml logs -f",

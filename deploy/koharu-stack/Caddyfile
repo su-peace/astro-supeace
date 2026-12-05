@@ -9,5 +9,5 @@
 
 {$BLOG_DOMAIN} {
 	encode zstd gzip
-	reverse_proxy astro-koharu:4321
+	reverse_proxy astro-supeace:4321
 }

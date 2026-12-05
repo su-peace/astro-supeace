@@ -110,8 +110,8 @@ services:
     volumes:
       - media-cache-data:/var/lib/koharu/media-cache
 
-  astro-koharu:
-    image: astro-koharu:${ASTRO_KOHARU_VERSION:?Set ASTRO_KOHARU_VERSION in .env}
+  astro-supeace:
+    image: astro-supeace:${ASTRO_SUPEACE_VERSION:?Set ASTRO_SUPEACE_VERSION in .env}
     build:
       context: ../..
       dockerfile: docker/Dockerfile

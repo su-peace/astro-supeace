@@ -1,10 +1,10 @@
 # Koharu 双服务部署样例
 
-这是一条面向个人博客的单机部署基线：一台 Linux VPS 同时运行 astro-koharu、koharu-suite、
+这是一条面向个人博客的单机部署基线：一台 Linux VPS 同时运行 astro-supeace、koharu-suite、
 PostgreSQL 18 和 Caddy。Caddy 为博客与 suite 两个子域名自动申请 HTTPS 证书；数据库、suite 与 Astro
 端口只在 Docker 网络内开放。
 
-> 这份样例要求已经公开发布的 astro-koharu 与 koharu-suite 精确版本。首次公开版本发布完成前，
+> 这份样例要求已经公开发布的 astro-supeace 与 koharu-suite 精确版本。首次公开版本发布完成前，
 > `.env.example` 中的版本号只是预定值，不能据此假定 GHCR 镜像已经存在。
 
 ## 你会得到什么
@@ -19,7 +19,7 @@ Telegram public channel
                               suite server
                                     │
                                     ▼
-Browser ──HTTPS──► Caddy ─────► astro-koharu
+Browser ──HTTPS──► Caddy ─────► astro-supeace
              └───────────────► Owner Desk / public API
 ```
 
@@ -35,7 +35,7 @@ Browser ──HTTPS──► Caddy ─────► astro-koharu
 2. 把两个 DNS `A`/`AAAA` 记录指向这台主机，例如 `blog.example.com` 与 `suite.example.com`。
 3. 放行 80 和 443；不要把 3000、4321、5432 暴露到公网。
 4. 使用 BotFather 创建一个 Bot，把它设为所有目标**公开频道**的管理员。
-5. 从 astro-koharu 的精确 Release tag checkout，并在 `config/site.yaml` 开启 Moments。
+5. 从 astro-supeace 的精确 Release tag checkout，并在 `config/site.yaml` 开启 Moments。
 
 ```yaml
 moments:
@@ -59,7 +59,7 @@ chmod 600 deploy/koharu-stack/.env
 编辑 `.env`：
 
 - 域名只写 hostname，不要带 `https://`、路径或结尾斜线。
-- `KOHARU_IMAGE` 与 `ASTRO_KOHARU_VERSION` 使用 Release 中的精确版本。
+- `KOHARU_IMAGE` 与 `ASTRO_SUPEACE_VERSION` 使用 Release 中的精确版本。
 - 用不同的高熵值填写 PostgreSQL 与 Better Auth secret。
 - `TELEGRAM_BOT_TOKEN` 只保存在服务器 `.env`，不要发到 Issue、日志或截图。
 
@@ -127,7 +127,7 @@ docker compose --env-file deploy/koharu-stack/.env \
   -f deploy/koharu-stack/compose.yaml ps
 
 docker compose --env-file deploy/koharu-stack/.env \
-  -f deploy/koharu-stack/compose.yaml logs --tail=100 caddy suite-server suite-worker astro-koharu
+  -f deploy/koharu-stack/compose.yaml logs --tail=100 caddy suite-server suite-worker astro-supeace
 ```
 
 ## 4. 验收
@@ -183,7 +183,7 @@ curl --fail https://suite.example.com/readyz
 docker compose --env-file deploy/koharu-stack/.env \
   -f deploy/koharu-stack/compose.yaml exec suite-worker node dist/cli.js health worker
 docker compose --env-file deploy/koharu-stack/.env \
-  -f deploy/koharu-stack/compose.yaml logs --tail=100 suite-server astro-koharu
+  -f deploy/koharu-stack/compose.yaml logs --tail=100 suite-server astro-supeace
 ```
 
 首页是已构建的静态内容，suite 故障只应影响 Moments 动态区域。

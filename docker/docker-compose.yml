@@ -1,5 +1,5 @@
 # =============================================================================
-# Docker Compose for astro-koharu
+# Docker Compose for astro-supeace
 # =============================================================================
 # Usage:
 #   1. Copy ../.env.example to ../.env and fill in your values
@@ -12,8 +12,8 @@
 # =============================================================================
 
 services:
-  astro-koharu:
-    image: astro-koharu:latest
+  astro-supeace:
+    image: astro-supeace:latest
     build:
       context: ..
       dockerfile: docker/Dockerfile
@@ -27,8 +27,8 @@ services:
       start_period: 5s
       retries: 3
     networks:
-      - astro-koharu-network
+      - astro-supeace-network
 
 networks:
-  astro-koharu-network:
+  astro-supeace-network:
     driver: bridge

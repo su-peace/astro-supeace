@@ -42,7 +42,7 @@ test('cms:install honors workspace build approvals and shares the root lockfile'
     writeFileSync(
       path.join(root, 'cms', 'package.json'),
       JSON.stringify({
-        name: 'astro-koharu-cms',
+        name: 'astro-supeace-cms',
         private: true,
         dependencies: { [packageName]: `file:../${packageName}-1.0.0.tgz` },
       }),
